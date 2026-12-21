@@ -1,0 +1,6 @@
+Linked Amendment v0.3 materials for OSF registration mbfp6 (https://osf.io/mbfp6/)
+
+Copyright (c) 2026 Jinlong Xu
+
+Licensed under the Creative Commons Attribution 4.0 International License (CC-BY 4.0).
+To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/legalcode

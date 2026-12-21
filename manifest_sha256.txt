@@ -1,0 +1,2 @@
+7511b74ecd0d46621e4eb2a5eab00db63cf24fca61b1ffe4b0819e42db356eff  SAP_v0.3_amendment_2026-12-21.md
+b32abd26f526ad458643ac340a1c523e0e33aa3f21e8c0f59e0acc64e2c7b3fa  SAP_v0.3_amendment_2026-12-21.pdf
